@@ -1,0 +1,390 @@
+{
+  "name": "Food Delivery Route Analytics - Fixed",
+  "dataColors": [
+    "#1F77B4",
+    "#FF7F0E",
+    "#2CA02C",
+    "#D62728",
+    "#9467BD",
+    "#8C564B",
+    "#E377C2",
+    "#7F7F7F",
+    "#BCBD22",
+    "#17BECF"
+  ],
+  "background": "#0B1014",
+  "foreground": "#F5F7FA",
+  "tableAccent": "#17BECF",
+
+  "visualStyles": {
+    "*": {
+      "*": {
+        "title": [
+          {
+            "show": true,
+            "fontColor": {
+              "solid": {
+                "color": "#F5F7FA"
+              }
+            },
+            "fontSize": 12,
+            "fontFamily": "Segoe UI Semibold"
+          }
+        ],
+        "background": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#141A22"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": false
+          }
+        ]
+      }
+    },
+
+    "page": {
+      "*": {
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#0B1014"
+              }
+            },
+            "transparency": 0
+          }
+        ]
+      }
+    },
+
+    "card": {
+      "*": {
+        "title": [
+          {
+            "fontSize": 11,
+            "fontFamily": "Segoe UI",
+            "fontColor": {
+              "solid": {
+                "color": "#AEB6C1"
+              }
+            }
+          }
+        ],
+        "categoryLabels": [
+          {
+            "show": false
+          }
+        ],
+        "labels": [
+          {
+            "color": {
+              "solid": {
+                "color": "#F5F7FA"
+              }
+            },
+            "fontSize": 20,
+            "fontFamily": "Segoe UI Semibold"
+          }
+        ],
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#141A22"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#1F2833"
+              }
+            },
+            "radius": 6
+          }
+        ]
+      }
+    },
+
+    "slicer": {
+      "*": {
+        "general": [
+          {
+            "outlineWeight": 1
+          }
+        ],
+        "title": [
+          {
+            "fontSize": 11,
+            "fontFamily": "Segoe UI Semibold",
+            "fontColor": {
+              "solid": {
+                "color": "#F5F7FA"
+              }
+            }
+          }
+        ],
+        "items": [
+          {
+            "fontColor": {
+              "solid": {
+                "color": "#F5F7FA"
+              }
+            },
+            "fontSize": 10,
+            "fontFamily": "Segoe UI"
+          }
+        ],
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#141A22"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#1F2833"
+              }
+            },
+            "radius": 6
+          }
+        ]
+      }
+    },
+
+    "categoricalColumnChart": {
+      "*": {
+        "categoryAxis": [
+          {
+            "show": true,
+            "axisColor": {
+              "solid": {
+                "color": "#AEB6C1"
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": "#AEB6C1"
+              }
+            },
+            "fontSize": 10,
+            "fontFamily": "Segoe UI"
+          }
+        ],
+        "valueAxis": [
+          {
+            "show": true,
+            "axisColor": {
+              "solid": {
+                "color": "#AEB6C1"
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": "#AEB6C1"
+              }
+            },
+            "fontSize": 10,
+            "fontFamily": "Segoe UI",
+            "labelDisplayUnits": 0
+          }
+        ],
+        "dataLabels": [
+          {
+            "show": false,
+            "color": {
+              "solid": {
+                "color": "#F5F7FA"
+              }
+            },
+            "fontSize": 9
+          }
+        ],
+        "legend": [
+          {
+            "show": true,
+            "fontColor": {
+              "solid": {
+                "color": "#AEB6C1"
+              }
+            },
+            "fontSize": 10,
+            "fontFamily": "Segoe UI"
+          }
+        ]
+      }
+    },
+
+    "lineChart": {
+      "*": {
+        "categoryAxis": [
+          {
+            "show": true,
+            "axisColor": {
+              "solid": {
+                "color": "#AEB6C1"
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": "#AEB6C1"
+              }
+            },
+            "fontSize": 10,
+            "fontFamily": "Segoe UI"
+          }
+        ],
+        "valueAxis": [
+          {
+            "show": true,
+            "axisColor": {
+              "solid": {
+                "color": "#AEB6C1"
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": "#AEB6C1"
+              }
+            },
+            "fontSize": 10,
+            "fontFamily": "Segoe UI"
+          }
+        ],
+        "dataLabels": [
+          {
+            "show": false
+          }
+        ],
+        "legend": [
+          {
+            "show": true,
+            "fontColor": {
+              "solid": {
+                "color": "#AEB6C1"
+              }
+            },
+            "fontSize": 10,
+            "fontFamily": "Segoe UI"
+          }
+        ]
+      }
+    },
+
+    "tableEx": {
+      "*": {
+        "grid": [
+          {
+            "gridVertical": true,
+            "gridHorizontal": false,
+            "gridVerticalColor": {
+              "solid": {
+                "color": "#1F2833"
+              }
+            },
+            "gridVerticalWeight": 1
+          }
+        ],
+        "columnHeaders": [
+          {
+            "fontColor": {
+              "solid": {
+                "color": "#F5F7FA"
+              }
+            },
+            "backColor": {
+              "solid": {
+                "color": "#141A22"
+              }
+            },
+            "fontSize": 11,
+            "fontFamily": "Segoe UI Semibold"
+          }
+        ],
+        "values": [
+          {
+            "fontColor": {
+              "solid": {
+                "color": "#E5E9F0"
+              }
+            },
+            "backColor": {
+              "solid": {
+                "color": "#0B1014"
+              }
+            },
+            "fontSize": 10,
+            "fontFamily": "Segoe UI"
+          }
+        ]
+      }
+    },
+
+    "matrix": {
+      "*": {
+        "rowHeaders": [
+          {
+            "fontColor": {
+              "solid": {
+                "color": "#E5E9F0"
+              }
+            },
+            "fontSize": 10,
+            "fontFamily": "Segoe UI"
+          }
+        ],
+        "columnHeaders": [
+          {
+            "fontColor": {
+              "solid": {
+                "color": "#E5E9F0"
+              }
+            },
+            "fontSize": 10,
+            "fontFamily": "Segoe UI"
+          }
+        ],
+        "values": [
+          {
+            "fontColor": {
+              "solid": {
+                "color": "#D8DEE9"
+              }
+            },
+            "fontSize": 10,
+            "fontFamily": "Segoe UI"
+          }
+        ],
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#0B1014"
+              }
+            },
+            "transparency": 0
+          }
+        ]
+      }
+    }
+  }
+}
